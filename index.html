@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seleção de Dispositivo</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* Reset básico */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Roboto', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: #fff;
+  }
+
+  .container {
+    text-align: center;
+    background: rgba(0,0,0,0.6);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+    animation: fadeIn 1s ease forwards;
+  }
+
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+    animation: slideIn 1s ease forwards;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  button {
+    padding: 15px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #fff;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+  }
+
+  button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+  }
+
+  .celular {
+    background: #28a745;
+  }
+
+  .notebook {
+    background: #007bff;
+  }
+
+  /* Animações */
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+
+  @keyframes slideIn {
+    from {transform: translateY(-20px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+  }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Olá! Você está usando celular ou notebook?</h1>
+  <div class="buttons">
+    <button class="celular" onclick="redirecionar('celular')">Celular</button>
+    <button class="notebook" onclick="redirecionar('notebook')">Notebook</button>
+  </div>
+</div>
+
+
+<script>
+function redirecionar(tipo) {
+  if(tipo === 'celular') {
+    window.location.href = 'https://mariacecilia69.github.io/MDRap2/';
+  } else {
+    window.location.href = 'https://mariacecilia69.github.io/mdrp2/';
+  }
+}
+</script>
+</body>
+</html>
